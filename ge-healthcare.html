@@ -831,7 +831,7 @@
 <!-- ── Overview ──────────────────────────────────────────── -->
 <section id="overview">
     <div class="overview-problem reveal">
-	      GE Healthcare needed product direction for MR imaging software where avoidable delay meant expensive scanner time sitting idle. We observed 78 real scans and interviewed 57 participants across 9 hospitals. The research gave the team evidence to drive adoption and align around workflow, not preference. Technologists had to change how they worked inside a new platform, so the design had to earn that change.
+	      GE Healthcare needed product direction for its MR imaging software. Avoidable software delay left costly scanners sitting idle between scans. We observed 78 real scans and interviewed 57 participants across 9 hospitals. The research gave the team evidence to drive adoption and align around workflow, not preference. Technologists had to change how they worked inside a new platform, so the design had to make that change worth making.
     </div>
   <div class="project-details reveal">
     <div class="detail-group">
@@ -879,7 +879,7 @@
 <section id="challenge">
   <div class="section-eyebrow reveal-left">01 The Problem</div>
     <div class="challenge-body reveal">
-	      <p>The project started in the field because GE Healthcare had a throughput problem, and throughput was a business problem. If a scan room lost minutes to avoidable software work, the scanner lost revenue. GE put the cost at roughly $2.3M in lost utilization per machine each year. We observed technologists across 9 hospitals in 6 countries to see where the workflow actually broke down.</p>
+	      <p>The project started in the field because GE Healthcare was seeing slower throughput in scan rooms, and that cost its customers money. If a room lost minutes to avoidable software work, the scanner sat idle when it could have been earning. GE put the cost at roughly $2.3M in lost utilization per machine each year. We observed technologists across 9 hospitals in 6 countries to see where the workflow actually broke down.</p>
 	      <p>The pattern became clear in the room. Technologists were managing hidden state, inconsistent tools, and a worklist that moved slower than the patient queue. They were trying to care for the patient and keep the exam moving while the console kept forcing them to re-orient themselves.</p>
       <p>The fieldwork produced more than 80 pain points across 8 workflow stages. Those findings became a 57-page interaction specification for the AW Server convergence program, covering the major surfaces from worklist behavior to series navigation.</p>
     </div>
@@ -1285,7 +1285,7 @@
       <span class="insight-idx reveal">02</span>
       <div class="insight-label reveal">Before screen design, the research had to establish the product model.</div>
       <div class="insight-body reveal">
-		        <p>The existing product had grown without a clear organizing model. Fieldwork made the split obvious: Browser was for finding and preparing; Viewer was for acquiring and assessing. Locking that distinction into the architecture gave every later screen decision a stable product logic.</p>
+		        <p>The existing product had grown without a clear organizing model. Fieldwork made the split obvious: Browser was for finding and preparing; Viewer was for acquiring and assessing. Building that distinction into the architecture gave later screen decisions a consistent basis.</p>
         <div class="dw-artifact" style="margin-top:28px;">
           <img src="images/ge information architecture.png" class="process-img-contain" alt="AW Server interaction architecture: page types, content hierarchy, and navigation structure">
           <div class="process-img-caption">AW Server interaction architecture - product structure before individual screen concepts were designed</div>
@@ -1317,7 +1317,7 @@
 
     <div class="insight">
       <span class="insight-idx reveal">04</span>
-      <div class="insight-label reveal">Series navigation was a high-friction moment that needed a structural fix, not a cosmetic cleanup.</div>
+      <div class="insight-label reveal">Series navigation was where friction was worst, and it needed a structural fix.</div>
       <div class="insight-body reveal">
 		        <p>Moving between series took too many clicks, and the default viewport often showed the first localizer instead of the most recent acquisition. Technologists had to hunt for their place in the exam. The series navigator gave that state a permanent home, with floating and docked modes to support different throughput environments.</p>
         <div class="dw-artifact" style="margin-top:28px;">
@@ -1464,10 +1464,10 @@
 
     <div class="insight">
       <span class="insight-idx reveal">01</span>
-	      <div class="insight-label reveal">The highest-leverage friction appeared before the scan started.</div>
+	      <div class="insight-label reveal">The worst friction came before the scan started.</div>
       <div class="insight-body reveal">
 	        <p>The pattern held across all six countries. Too much time burned on setup: finding the right patient, locating prior exams, adapting protocols, and entering data the scanner should already have known. In high-throughput sites, that overhead was the difference between a smooth day and a backlog that compounded all afternoon.</p>
-		        <p>Browser behavior, worklist logic, search, and pre-populated data became the front door to the exam. Every minute saved in setup was a minute the scanner could actually run.</p>
+		        <p>Browser behavior, worklist logic, search, and pre-populated data became the front door to the exam. Each minute saved in setup was a minute the scanner could run.</p>
         <div class="insight-data-point">
           <span class="insight-data-num">78</span>
           <span class="insight-data-label">scans observed across all 9 hospitals</span>
@@ -1480,7 +1480,7 @@
 	      <div class="insight-label reveal">Automation was welcome when it preserved clinical control.</div>
       <div class="insight-body reveal">
 		        <p>Technologists wanted pre-populated patient data, smart protocol defaults, and faster setup for routine cases. When concepts removed too much manual involvement, experienced technologists pushed back. They wanted help with predictable work, not removal from judgment calls.</p>
-		        <p>The design rule was simple: automate the predictable parts and keep technologists in control of decisions that required expertise.</p>
+		        <p>The design rule we settled on: automate the predictable parts, and keep technologists in control of decisions that need expertise.</p>
         <div class="insight-data-point">
           <span class="insight-data-num">4</span>
           <span class="insight-data-label">persona types, each with distinct automation needs</span>
@@ -1490,10 +1490,10 @@
 
     <div class="insight">
       <span class="insight-idx reveal">03</span>
-	      <div class="insight-label reveal">Patient reassurance was a scan-quality issue, not a hospitality detail.</div>
+	      <div class="insight-label reveal">Patient reassurance affected scan quality.</div>
       <div class="insight-body reveal">
-	        <p>The technologists who got the best images spent time making patients feel safe before the bore. A calm patient holds still. A still patient produces a cleaner image. A cleaner image reduces rescans and protects the schedule.</p>
-		        <p>That changed how the team treated patient-facing features. Welcome information, education screens, and positioning guidance affected image quality and throughput, not just patient comfort.</p>
+	        <p>The technologists who got the best images spent time making patients feel safe before the bore. A calm patient is easier to scan. Fewer motion problems mean fewer rescans, which protects the schedule.</p>
+		        <p>That changed how the team treated patient-facing features. Welcome information, education screens, and positioning guidance affected image quality and throughput, as well as patient comfort.</p>
         <div class="insight-data-point">
           <span class="insight-data-num">9</span>
           <span class="insight-data-label">hospitals across 3 throughput models</span>
