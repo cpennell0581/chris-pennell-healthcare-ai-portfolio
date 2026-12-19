@@ -879,7 +879,7 @@
 <section id="challenge">
   <div class="section-eyebrow reveal-left">01 The Problem</div>
     <div class="challenge-body reveal">
-	      <p>The project started in the field because GE Healthcare was seeing slower throughput in scan rooms, and that cost its customers money. If a room lost minutes to avoidable software work, the scanner sat idle when it could have been earning. GE put the cost at roughly $2.3M in lost utilization per machine each year. We observed technologists across 9 hospitals in 6 countries to see where the workflow actually broke down.</p>
+	      <p>GE Healthcare wanted to understand where MRI technologists were losing time. A few extra minutes at the console can delay the next scan, and GE estimated the annual cost of lost use at roughly $2.3 million per machine. We watched technologists work in nine hospitals across six countries to see which delays the software could help prevent.</p>
 	      <p>The pattern became clear in the room. Technologists were managing hidden state, inconsistent tools, and a worklist that moved slower than the patient queue. They were trying to care for the patient and keep the exam moving while the console kept forcing them to re-orient themselves.</p>
       <p>The fieldwork produced more than 80 pain points across 8 workflow stages. Those findings became a 57-page interaction specification for the AW Server convergence program, covering the major surfaces from worklist behavior to series navigation.</p>
     </div>
@@ -1265,7 +1265,7 @@
 
     <div class="insight">
       <span class="insight-idx reveal">01</span>
-      <div class="insight-label reveal">The toolbar had grown by accretion. The redesign had to reduce visual competition without slowing expert users down.</div>
+      <div class="insight-label reveal">New tools had been added to the toolbar over time. We wanted the controls technologists used most to be easy to spot without moving them out of an experienced user’s reach.</div>
       <div class="insight-body reveal">
 		        <p>Experts had learned to ignore most of the interface. Newer technologists were overwhelmed by it. The redesign started from what we saw in the room: make the workspace easier to read without taking speed away from experienced users.</p>
         <div class="dw-pair dw-story-pair" style="margin-top:28px;">
@@ -1295,7 +1295,7 @@
 
     <div class="insight">
       <span class="insight-idx reveal">03</span>
-      <div class="insight-label reveal">A small set of tools carried most scan work. Finding the patient before the exam was often harder than running the exam.</div>
+      <div class="insight-label reveal">Technologists relied on a handful of tools for most scans, but often had trouble finding the right patient record before they could begin.</div>
       <div class="insight-body reveal">
 		        <p>Across sites, 80–90% of toolbar use came from a handful of functions. Grouping tools by frequency and context shortened the expert path and made the toolbar more legible for newer technologists. In the browser, slow worklist search repeated across a full day became a throughput problem, so progressive filters kept the query running while the technologist narrowed criteria.</p>
         <div class="dw-pair" style="margin-top:28px; grid-template-columns: 1fr 1.6fr;">
@@ -1317,7 +1317,7 @@
 
     <div class="insight">
       <span class="insight-idx reveal">04</span>
-      <div class="insight-label reveal">Series navigation was where friction was worst, and it needed a structural fix.</div>
+      <div class="insight-label reveal">Technologists needed a clearer way to move between image series.</div>
       <div class="insight-body reveal">
 		        <p>Moving between series took too many clicks, and the default viewport often showed the first localizer instead of the most recent acquisition. Technologists had to hunt for their place in the exam. The series navigator gave that state a permanent home, with floating and docked modes to support different throughput environments.</p>
         <div class="dw-artifact" style="margin-top:28px;">
